@@ -1,4 +1,5 @@
-    Handlebars is a way to use templates in our code. It is based on the Mustache language but has been improved upon.
+    Handlebars is a way to use templates in our code. It is based on the Mustache language but has been 
+improved upon.
 It can be used separately from HTML for cleaner code. Handlebars can be downloaded and then used by writing a script in the code. There is also a hosted version that can be used.
 From File
 <script src="handlebars-v2.0.0.js"></script>
