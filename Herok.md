@@ -1,0 +1,2 @@
+ I went through the steps to install Heroku. Everything worked except for bring up the site in the browser. I also could not
+complete building my own server. I copied the server.js file and tried to run it from the command line but nothing happens so I'm stuck at that point. 
