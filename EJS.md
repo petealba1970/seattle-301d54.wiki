@@ -1,4 +1,5 @@
 ExpressJS is a web application framework that provides you with a simple API to build websites, web apps and back ends. With ExpressJS, you need not worry about low level protocols, processes, etc.  It is very flexible and pluggable. It is often used for templating. Using a templating system we can assign lists to variables and reuse them with loops among other ways.
+EJS let's us spin up quick applications when we don't need anything too complex. By using partials and having the ability to easily pass variables to our views, we can build some great applications quickly.
    It$ is installed using the command: npm install ejs
 Options
 cache Compiled functions are cached, requires filename
