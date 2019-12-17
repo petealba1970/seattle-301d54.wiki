@@ -1,4 +1,5 @@
-        Partials come in handy when you want to reuse the same HTML across multiple views. We define that reusable bundle of code in a file and include it wherever we need it.
+      EJS PARTIALS
+  Partials come in handy when you want to reuse the same HTML across multiple views. We define that reusable bundle of code in a file and include it wherever we need it.
 For a reuasable navigation bar at the top of multiple pages:
 
 <!-- views/partials/navbar.ejs -->
