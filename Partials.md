@@ -12,8 +12,20 @@ For a reuasable navigation bar at the top of multiple pages:
         </nav>
     </div>
 In EJS, any JavaScript or non-HTML syntax you include in your templates is always surrounded by <% %> delimiters.
+A partial for a navbar
 <div class="container">
             <%- include('partials/navbar') %>
+A partial for a footer
+<div class="container">
+            <%- include('partials/navbar') %>
+            <div>
+                <h2>POST_TITLE</h2>
+                <p>by <a href="#">POST_AUTHOR</a></p>
+                <p>POST_CONTENT</p>
+                <hr>
+            </div>
+            <%- include('partials/footer') %>
+        </div>
             <div class="jumbotron">
                 <h1>All about Node</h1>
                 <p class="lead">Check out our articles below!</p>
